@@ -559,3 +559,22 @@ article {
 .project-link:hover {
   text-underline-offset: 0.3rem;
 }
+
+/* Old portfolio notice */
+
+.old-banner {
+  padding: 0.6rem 1rem;
+  text-align: center;
+  background: rgb(53, 53, 53);
+  color: white;
+}
+
+.old-banner a {
+  color: white;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.old-banner a:hover {
+  text-underline-offset: 0.3rem;
+}

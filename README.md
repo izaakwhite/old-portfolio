@@ -1,4 +1,6 @@
-# Portfolio-Website
+# Old Portfolio Website
+
+**This is my old portfolio.** My current one is at [izaakwhite.github.io](https://izaakwhite.github.io/).
 
 This is a simple portfolio website I made that anyone can use as a temple of their own, I followed a youtube tutorial and added my own svg backgrounds and adjusted some of the stylings
 
