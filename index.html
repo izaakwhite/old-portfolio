@@ -51,14 +51,14 @@
                 <h1 class = "title">Izaak W. White</h1>
                 <p class = "section_text-p2">Software Developer</p>
                 <div class = "btn-container">
-                    <button class="btn btn-color-2" onclick="window.open('./assets/Izaak_White_Resume.pdf')">
+                    <button class="btn btn-color-2" onclick="window.open('https://izaakwhite.github.io/assets/Izaak_White_Resume.pdf')">
                         Download CV
                     </button>
                     <button class="btn btn-color-1" onclick="location.href='./#contact'">
                         Contact Info
                     </button>
-                    <button class="btn btn-color-2" onclick="window.open('https://izaakwhite.github.io')">
-                        <strong>Other Portfolio</strong>
+                    <button class="btn btn-color-2" onclick="location.href='https://izaakwhite.github.io/'">
+                        <strong>Current Portfolio</strong>
                     </button>
                 </div>
                 <div id = "socials-container">
@@ -98,7 +98,7 @@
                                 class = "icon"
                             />
                             <h3>Experience</h3>
-                            <p>Hardware Security Research Assistant <br/> SkyCop</p>
+                            <p>Associate Software Engineer @ NetJets <br/> SWE Intern / Co-Op @ SkyCop <br/> Hardware Security Research Assistant @ Ohio University</p>
                         </div>
                         <div class = "details-containers">
                             <img 
@@ -116,9 +116,16 @@
                             learning and building. My fascination with computers started on the hardware side — I
                             built my first PC at 15 and still love tinkering with electronics — and grew into a
                             love of programming through high-school classes in Java and C++. In college I leaned
-                            into computer science and now code across the stack, mainly in C++ and JS/React. As a
+                            into computer science and now code across the stack, mainly in Python, C++ and JS/React. As a
                             hardware security researcher I wrote C++ kernels, got comfortable with GitHub, Linux,
                             and PyMTL3 (a Python-based HDL similar to Verilog), and dug into CGRA architectures.
+                        </p>
+                        <br/>
+                        <p>
+                            My senior year I worked on a team of four to build a continuous training pipeline on
+                            AWS for SkyCop, improving state recognition accuracy from ~60% to 90%+. I am currently
+                            an Associate Software Engineer at NetJets, working across a full-stack environment
+                            using TypeScript, React, GraphQL, AWS, PostgreSQL, Oracle DB, Java, and Gradle.
                             I work well on teams, communicate clearly, and pick up new tools quickly — I'm always
                             looking for the next thing to learn.
                         </p>
@@ -221,6 +228,22 @@
                                 <img src="./assets/checkmark.png" alt="Experience icon" class="icon header-icon"/>
                                 <h3 class="header-text">Git</h3>
                             </article>
+                            <article class="header-content">
+                                <img src="./assets/checkmark.png" alt="Experience icon" class="icon header-icon"/>
+                                <h3 class="header-text">GraphQL</h3>
+                            </article>
+                            <article class="header-content">
+                                <img src="./assets/checkmark.png" alt="Experience icon" class="icon header-icon"/>
+                                <h3 class="header-text">PostgreSQL</h3>
+                            </article>
+                            <article class="header-content">
+                                <img src="./assets/checkmark.png" alt="Experience icon" class="icon header-icon"/>
+                                <h3 class="header-text">Oracle DB</h3>
+                            </article>
+                            <article class="header-content">
+                                <img src="./assets/checkmark.png" alt="Experience icon" class="icon header-icon"/>
+                                <h3 class="header-text">Gradle</h3>
+                            </article>
                         </div>
                     </div>
                     <div class="details-container">
@@ -267,14 +290,41 @@
         
         
         <section id = "projects">
-            <p class = "section_text-p">Here About Some Of My</p>
+            <p class = "section_text-p">Hear About Some Of My</p>
             <h1 class = "title">Projects</h1>
             <div class = "experience-details-container">
                 <div class="about-containers">
                     <div class = "details-container color-container">
-                        <div class = "article-container">
-                
-                        </div>
+                        <h2 class = "experience-sub-title">Tidy</h2>
+                        <p class = "project-description">
+                            A command-line tool in Rust that finds CSS you have already written: duplicate
+                            classes and rules, inline styles that match an existing class, and conflicting
+                            Tailwind utilities. Runs as a pre-commit hook and fixes the safe cases itself.
+                            Published on npm with builds for Windows, macOS and Linux.
+                            <a class="project-link" href="https://izaakwhite.github.io/tidy/" target="_blank" rel="noopener">View Tidy</a>
+                        </p>
+                    </div>
+                    <div class = "details-container color-container">
+                        <h2 class = "experience-sub-title">Shelf TV Launcher</h2>
+                        <p class = "project-description">
+                            A custom Android TV home-screen launcher in Kotlin / Jetpack Compose, built for a
+                            low-power TCL TV. Three original themes, D-pad focus animations, drag-to-reorder,
+                            HDMI input switching, and synthesized UI audio. ~1.3 s cold start, 42 MB RAM,
+                            and no network permission.
+                            <a class="project-link" href="https://github.com/izaakwhite/shelf-launcher" target="_blank" rel="noopener">View on GitHub</a>
+                        </p>
+                    </div>
+                    <div class = "details-container color-container">
+                        <h2 class = "experience-sub-title">Job Application Tracker</h2>
+                        <p class = "project-description">
+                            A self-hosted job-search dashboard built with Node.js / Express and vanilla JS.
+                            Connects to a Google Sheet or an uploaded .xlsx / .csv, normalizes free-form
+                            application statuses into a fixed funnel, and computes response, interview, and
+                            offer rates.
+                            <a class="project-link" href="https://github.com/izaakwhite/job-app-tracker" target="_blank" rel="noopener">View on GitHub</a>
+                        </p>
+                    </div>
+                    <div class = "details-container color-container">
                         <h2 class = "experience-sub-title">Guardian State Recognizer</h2>
                         <p class = "project-description">
                             An end-to-end AWS data and ML pipeline for driver-state recognition. A CDK-deployed
@@ -284,9 +334,6 @@
                         </p>
                     </div>
                     <div class = "details-container color-container">
-                        <div class = "article-container">
-            
-                        </div>
                         <h2 class = "experience-sub-title">Cancer Predictor </h2>
                         <p class = "project-description">
                             An ID3-style decision tree classifier built from scratch in Python to predict cancer
@@ -297,9 +344,6 @@
                         </p>
                     </div>
                     <div class = "details-container color-container">
-                        <div class = "article-container">
-                    
-                        </div>
                         <h2 class = "experience-sub-title">CGRA Hardware Security Research</h2>
                         <p class = "project-description">
                             Research work on Coarse-Grained Reconfigurable Architectures using CGRA-Flow,
@@ -309,9 +353,6 @@
                         </p>
                     </div>
                     <div class = "details-container color-container">
-                        <div class = "article-container">
-                            
-                        </div>
                         <h2 class = "experience-sub-title">SystemVerilog MIPS CPU</h2>
                         <p class = "project-description">
                             A single-cycle MIPS-style CPU implemented in SystemVerilog with a full datapath
@@ -321,9 +362,6 @@
                         </p>
                     </div>
                     <div class = "details-container color-container">
-                        <div class = "article-container">
-                            
-                        </div>
                         <h2 class = "experience-sub-title">Parallel Hash Cracker</h2>
                         <p class = "project-description">
                             A distributed SHA-256 password cracker written in C with OpenMPI. Splits the
@@ -334,9 +372,6 @@
                         </p>
                     </div>
                     <div class = "details-container color-container">
-                        <div class = "article-container">
-                            
-                        </div>
                         <h2 class = "experience-sub-title">Custom Bash Shell</h2>
                         <p class = "project-description">
                             A Unix shell implemented in C++ with a Flex scanner and Bison parser. Builds a
@@ -347,9 +382,6 @@
                         </p>
                     </div>
                     <div class = "details-container color-container">
-                        <div class = "article-container">
-
-                        </div>
                         <h2 class = "experience-sub-title">Wordle Clone</h2>
                         <p class = "project-description">
                             A full-stack Wordle clone built with a team using JavaScript, React, Node, Tailwind
@@ -360,9 +392,6 @@
                         </p>
                     </div>
                     <div class = "details-container color-container">
-                        <div class = "article-container">
-
-                        </div>
                         <h2 class = "experience-sub-title">Spotify Karaoke App</h2>
                         <p class = "project-description">
                             A full-stack web app that lets users log in with Spotify, play songs, and follow
@@ -373,9 +402,6 @@
                         </p>
                     </div>
                     <div class = "details-container color-container">
-                        <div class = "article-container">
-
-                        </div>
                         <h2 class = "experience-sub-title">Arduino RTC Clock + LED Sign</h2>
                         <p class = "project-description">
                             A standalone clock and message display built around an Arduino microcontroller
@@ -399,7 +425,7 @@
                     alt ="email icon" 
                     class = "icon contact-icon email-icon"
                     />
-                    <p><a href="mailto:ww655421@ohio.edu">ww655421@ohio.edu</a></p>
+                    <p><a href="mailto:izaak.w.white@gmail.com">izaak.w.white@gmail.com</a></p>
                 </div>
                 <div class = "contact-info-container">
                     <img 
@@ -407,7 +433,7 @@
                     alt ="LinkedIn icon" 
                     class = "icon contact-icon"
                     />
-                    <p><a href="https://www.linkedin.com/in/izaak-white">LinkedIn</a></p>
+                    <p><a href="https://www.linkedin.com/in/izaak-white-994319266/">LinkedIn</a></p>
                 </div>
             </div>
             
@@ -423,7 +449,7 @@
                     </ul>
                 </div>
             </nav>
-            <p>Copyright &copy; 2024 Izaak W. White. All Rights Reserved</p>
+            <p>Copyright &copy; 2026 Izaak W. White. All Rights Reserved</p>
         </footer>
         <script src="script.js"></script>
     </body>

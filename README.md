@@ -15,5 +15,7 @@ I used vscode and used the live server extension to view my webpage prior to dep
 
 ## How to deploy:
 
-I used netlify to deploy since they make it really simple, plus you can buy a custom domain name + hosting
-Could use docker and AWS to deploy as well or however you prefer to deploy node 'servers'
+Every push to `main` deploys to GitHub Pages through `.github/workflows/site.yml`.
+In the repo settings, Pages > Source must be set to "GitHub Actions".
+
+The address follows the repo name: `https://izaakwhite.github.io/<repo-name>/`.

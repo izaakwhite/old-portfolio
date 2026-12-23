@@ -547,3 +547,15 @@ article {
 .btm-1rem {
   bottom: 1rem;
 }
+
+.project-link {
+  display: block;
+  width: fit-content;
+  margin-top: 0.75rem;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.project-link:hover {
+  text-underline-offset: 0.3rem;
+}
