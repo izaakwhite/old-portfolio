@@ -461,6 +461,13 @@ section {
     }
 }
 
+/* Center a card left alone on the last row of three */
+@media (min-width: 1201px) {
+    #projects .details-container:last-child:nth-child(3n + 1) {
+        grid-column: 2;
+    }
+}
+
 /* Contact */
 
 #contact {
