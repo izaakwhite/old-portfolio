@@ -359,24 +359,46 @@ section {
     flex-direction: column;
 }
 
-.article-container{
+.skill-list {
     display: flex;
-    text-align: initial;
-    flex-wrap: wrap;    
-    flex-direction: row;
-    gap: 2.5rem;
-    justify-content: space-around;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+    list-style: none;
 }
 
-article{
-    display: flex;
-    width: 14rem;
-    justify-content: space-around;
-    gap: 0.25rem;
+.skill-list li {
+    padding: 0.4rem 1rem;
+    border: rgb(163, 163, 163) 0.1rem solid;
+    border-radius: 2rem;
+    background: rgb(250, 250, 250);
+    color: rgb(53, 53, 53);
+    font-weight: 500;
 }
 
-article .icon {
-    cursor: default;
+/* Size to the content so the short cards don't leave a tall gap below */
+#experience {
+    height: auto;
+    padding-bottom: 6rem;
+}
+
+#experience .details-container {
+    padding: 2rem 1.5rem;
+}
+
+#experience .experience-sub-title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+@media (max-width: 1200px) {
+    #experience {
+        padding-bottom: 2rem;
+    }
+
+    #experience .about-containers {
+        flex-direction: column;
+    }
 }
 
 
@@ -439,6 +461,13 @@ article .icon {
     }
 }
 
+/* Center a card left alone on the last row of three */
+@media (min-width: 1201px) {
+    #projects .details-container:last-child:nth-child(3n + 1) {
+        grid-column: 2;
+    }
+}
+
 /* Contact */
 
 #contact {
@@ -495,47 +524,6 @@ footer p{
 
 .top-arrow {
   right: 4rem;
-}
-
-/* H3 Targeting For Text Align */
-
-/*#experience .article-container h3 {
-  text-align: left;
-}*/
-
-/* Container to manage grid layout */
-.article-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Split into 2 columns when wide */
-  gap: 2.5rem; 
-  justify-items: center; 
-  align-items: center; 
-}
-
-article {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  width: 100%;
-  max-width: 250px;
-}
-
-.header-content {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-left: 5rem; 
-}
-
-.header-text {
-  text-align: left;
-  font-size: 1.4rem;
-  color: #1d1b1b;
-  flex-grow: 1;
-  min-width: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 /* LONG BTN FOR SINGLE BUTTON PROJECTS */
